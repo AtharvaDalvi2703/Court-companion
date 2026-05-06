@@ -7,17 +7,18 @@ load_dotenv()
 
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY")
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY")
 
-if not GROQ_API_KEY or not GOOGLE_API_KEY:
-    raise ValueError("Missing GROQ_API_KEY or GOOGLE_API_KEY in .env file. Please ensure they are set.")
+if not ANTHROPIC_API_KEY:
+    raise ValueError("Missing ANTHROPIC_API_KEY in .env file. Please ensure it is set.")
 
 # Model identifiers
-MAIN_MODEL = os.environ.get("MAIN_MODEL", "llama-3.3-70b-versatile")
-ANALYSER_MODEL = os.environ.get("ANALYSER_MODEL", "llama-3.3-70b-versatile")
-GENERATOR_MODEL = os.environ.get("GENERATOR_MODEL", "llama-3.3-70b-versatile")
-VERIFIER_MODEL = os.environ.get("VERIFIER_MODEL", "openai/gpt-oss-120b")
-HEARING_PREP_MODEL = os.environ.get("HEARING_PREP_MODEL", "llama-3.1-8b-instant")
-EMBEDDING_MODEL = os.environ.get("EMBEDDING_MODEL", "models/text-embedding-004")
+MAIN_MODEL = os.environ.get("MAIN_MODEL", "claude-sonnet-4-5-20250929")
+ANALYSER_MODEL = os.environ.get("ANALYSER_MODEL", "claude-sonnet-4-5-20250929")
+GENERATOR_MODEL = os.environ.get("GENERATOR_MODEL", "claude-sonnet-4-5-20250929")
+VERIFIER_MODEL = os.environ.get("VERIFIER_MODEL", "claude-sonnet-4-5-20250929")
+HEARING_PREP_MODEL = os.environ.get("HEARING_PREP_MODEL", "claude-haiku-4-5-20251001")
+EMBEDDING_MODEL = os.environ.get("EMBEDDING_MODEL", "BAAI/bge-m3")
 
 # Paths (Compute relative to project root)
 PROJECT_ROOT = Path(__file__).parent.resolve()

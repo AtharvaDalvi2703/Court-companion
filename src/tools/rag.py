@@ -58,15 +58,17 @@ def retrieve(query: str, k: int = 5, filter_dict: Optional[dict] = None) -> list
             docs = results["documents"][0]
             metadatas = results["metadatas"][0]
             distances = results["distances"][0] if "distances" in results else [0] * len(docs)
+            chunk_ids = results["ids"][0] if "ids" in results else [""] * len(docs)
             
-            for doc, meta, dist in zip(docs, metadatas, distances):
-                if dist > 1.2:
+            for doc, meta, dist, chunk_id in zip(docs, metadatas, distances, chunk_ids):
+                if dist > 0.7:
                     continue
                 res = {
                     "text": doc,
                     "source": meta.get("source", "Unknown"),
                     "section": meta.get("section", None),
-                    "score": dist
+                    "score": dist,
+                    "chunk_id": chunk_id
                 }
                 formatted_results.append(res)
                 

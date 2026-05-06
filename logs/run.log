@@ -1,0 +1,39 @@
+2026-05-06 14:20:58,254 | INFO | NODE=RAG | LATENCY=11835ms | INPUT=query=Hello, what can you help me with? | OUTPUT=results=0
+2026-05-06 14:21:07,792 | INFO | NODE=Analyser | LATENCY=9538ms | INPUT=msg=Hello, what can you help me with? | OUTPUT=ERROR=1 validation error for AnalyserOutput
+recommended_actions.0.action_type
+  Input should be 'create_case', 'update_posture', 'add_event', 'add_deadline', 'generate_draft', 'trigger_handoff', 'requ
+2026-05-06 14:21:07,793 | INFO | NODE=Analyser | LATENCY=9538ms | INPUT=msg=Hello, what can you help me with? | OUTPUT=actions=0
+2026-05-06 14:21:16,802 | INFO | NODE=MainNode_Reply | LATENCY=9009ms | INPUT=msg=Hello, what can you help me with? | OUTPUT=reply=Hello! 👋 Welcome to Court Companion. I'm here to help you navigate legal notices
+2026-05-06 14:41:35,413 | INFO | NODE=RAG | LATENCY=26124ms | INPUT=query=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=results=0
+2026-05-06 14:41:51,949 | INFO | NODE=Analyser | LATENCY=16534ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=actions=3
+2026-05-06 14:41:51,950 | INFO | NODE=Analyser | LATENCY=16535ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=actions=3
+2026-05-06 14:42:03,808 | INFO | NODE=MainNode_Reply | LATENCY=11486ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation | OUTPUT=reply=Namaste! I understand your worry, and I'm here to help you understand your optio
+2026-05-06 15:20:11,326 | INFO | NODE=RAG | LATENCY=23656ms | INPUT=query=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=results=0
+2026-05-06 15:20:30,084 | INFO | NODE=Analyser | LATENCY=18757ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=actions=3
+2026-05-06 15:20:30,084 | INFO | NODE=Analyser | LATENCY=18757ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=actions=3
+2026-05-06 15:20:43,439 | INFO | NODE=DocGenerator | LATENCY=13065ms | INPUT=template=nalsa_form_a | OUTPUT=draft_len=2459
+2026-05-06 15:20:43,439 | INFO | NODE=DocGenerator | LATENCY=13319ms | INPUT=template=nalsa_form_a | OUTPUT=draft=OK
+2026-05-06 15:20:48,741 | INFO | NODE=Verifier | LATENCY=5298ms | INPUT=template=nalsa_form_a | OUTPUT=passed=True
+2026-05-06 15:20:48,741 | INFO | NODE=Verifier | LATENCY=5302ms | INPUT=template=nalsa_form_a | OUTPUT=passed=True
+2026-05-06 15:21:09,652 | INFO | NODE=MainNode_Reply | LATENCY=20903ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation | OUTPUT=reply=Namaste! 🙏
+
+I completely understand your worry about the illegal construction ne
+2026-05-06 15:25:28,744 | INFO | NODE=RAG | LATENCY=242ms | INPUT=query=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=results=0
+2026-05-06 15:25:59,689 | INFO | NODE=Analyser | LATENCY=30945ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=actions=4
+2026-05-06 15:25:59,691 | INFO | NODE=Analyser | LATENCY=30947ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation office asking them  | OUTPUT=actions=4
+2026-05-06 15:26:11,222 | INFO | NODE=MainNode_Reply | LATENCY=11495ms | INPUT=msg=namaste, I need help, 3 months back I had given a paper to municipal corporation | OUTPUT=reply=Namaste! I completely understand your worry about the construction next to your 
+2026-05-06 15:27:40,681 | INFO | NODE=RAG | LATENCY=293ms | INPUT=query=procedure statutory requirements CaseType.rti ProceduralStage.arguments I think i filed it as a gene | OUTPUT=results=0
+2026-05-06 15:28:02,881 | INFO | NODE=Analyser | LATENCY=22199ms | INPUT=msg=I think i filed it as a general complaint, is there any way so that i can file rti or something like | OUTPUT=actions=3
+2026-05-06 15:28:02,882 | INFO | NODE=Analyser | LATENCY=22200ms | INPUT=msg=I think i filed it as a general complaint, is there any way so that i can file rti or something like | OUTPUT=actions=3
+2026-05-06 15:28:16,613 | INFO | NODE=MainNode_Reply | LATENCY=13705ms | INPUT=msg=I think i filed it as a general complaint, is there any way so that i can file r | OUTPUT=reply=Namaste! I completely understand your confusion – let me explain this clearly an
+2026-05-06 15:31:33,804 | INFO | NODE=RAG | LATENCY=357ms | INPUT=query=hello, please help me, I had given my flat on rent to a man and his wife last year February. I took  | OUTPUT=results=0
+2026-05-06 15:31:57,342 | INFO | NODE=Analyser | LATENCY=23537ms | INPUT=msg=hello, please help me, I had given my flat on rent to a man and his wife last year February. I took  | OUTPUT=actions=3
+2026-05-06 15:31:57,343 | INFO | NODE=Analyser | LATENCY=23538ms | INPUT=msg=hello, please help me, I had given my flat on rent to a man and his wife last year February. I took  | OUTPUT=actions=3
+2026-05-06 15:38:52,471 | INFO | NODE=RAG | LATENCY=22307ms | INPUT=query=Section 138 NI Act notice reply procedure hi, my neighbour kept giving me a cheque of 25000 rupees f | OUTPUT=results=2
+2026-05-06 15:39:14,366 | INFO | NODE=Analyser | LATENCY=21894ms | INPUT=msg=hi, my neighbour kept giving me a cheque of 25000 rupees for some work I did for him, but the cheque | OUTPUT=actions=4
+2026-05-06 15:39:14,368 | INFO | NODE=Analyser | LATENCY=21896ms | INPUT=msg=hi, my neighbour kept giving me a cheque of 25000 rupees for some work I did for him, but the cheque | OUTPUT=actions=4
+2026-05-06 15:39:32,259 | INFO | NODE=DocGenerator | LATENCY=17507ms | INPUT=template=s138_notice | OUTPUT=draft_len=1763
+2026-05-06 15:39:32,260 | INFO | NODE=DocGenerator | LATENCY=17808ms | INPUT=template=s138_notice | OUTPUT=draft=OK
+2026-05-06 15:39:39,587 | INFO | NODE=Verifier | LATENCY=7315ms | INPUT=template=s138_notice | OUTPUT=passed=False
+2026-05-06 15:39:39,592 | INFO | NODE=Verifier | LATENCY=7332ms | INPUT=template=s138_notice | OUTPUT=passed=False
+2026-05-06 15:39:53,676 | INFO | NODE=MainNode_Reply | LATENCY=14078ms | INPUT=msg=hi, my neighbour kept giving me a cheque of 25000 rupees for some work I did for | OUTPUT=reply=Hello! I completely understand how stressful this must be for you, especially wh

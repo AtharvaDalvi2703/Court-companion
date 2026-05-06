@@ -5,9 +5,6 @@ from src.models.generator_output import GeneratorOutput
 from src.models.verifier_output import VerifierOutput
 
 from src.nodes.main_node import main_node
-from src.nodes.doc_generator import doc_generator_node
-from src.nodes.verifier import verifier_node
-from src.nodes.hearing_prep import hearing_prep_node
 
 class GraphState(TypedDict):
     user_message: str
@@ -32,32 +29,11 @@ class GraphState(TypedDict):
 def build_graph():
     workflow = StateGraph(GraphState)
     
+    # Main Node is the sole orchestrator — it calls all other nodes inline
     workflow.add_node("main_node", main_node)
-    workflow.add_node("doc_generator", doc_generator_node)
-    workflow.add_node("verifier", verifier_node)
-    workflow.add_node("hearing_prep", hearing_prep_node)
     
-    # Conditional edge routing logic
-    def route_from_main(state: GraphState):
-        if state.get("needs_draft"):
-            return "doc_generator"
-        if state.get("needs_hearing_prep"):
-            return "hearing_prep"
-        return END
-        
     workflow.set_entry_point("main_node")
-    workflow.add_conditional_edges("main_node", route_from_main, {
-        "doc_generator": "doc_generator",
-        "hearing_prep": "hearing_prep",
-        END: END
-    })
-    
-    # doc_generator always goes to verifier
-    workflow.add_edge("doc_generator", "verifier")
-    # verifier ends the graph
-    workflow.add_edge("verifier", END)
-    # hearing prep ends the graph
-    workflow.add_edge("hearing_prep", END)
+    workflow.add_edge("main_node", END)
     
     return workflow.compile()
 

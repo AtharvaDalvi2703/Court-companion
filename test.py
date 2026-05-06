@@ -1,10 +1,13 @@
 import sys
 from pathlib import Path
 sys.path.append(str(Path(__file__).parent))
+import os
+os.environ["ANALYSER_MODEL"] = "llama-3.1-8b-instant"
+os.environ["MAIN_MODEL"] = "llama-3.1-8b-instant"
 from src.graph.build_graph import graph
 
 state = {
-    "user_message": "I received a cheque bounce notice today. The cheque was for ₹50,000 from Sharma. It bounced because of insufficient funds. The notice gives me 15 days. The cheque number is 456712 and it was from HDFC Bank, dated 15 October 2025.",
+    "user_message": "Hi, I had filed an application 2 months back asking the municipal corporation to give me information about the construction permit for the building next to my house. I'm worried it's illegal construction. They never replied. I sent the application by registered post on 15 August 2025 and paid the ₹10 fee. Now I don't know what to do. Can I do something or is it too late?",
     "uploaded_file_path": None,
     "parsed_text": None,
     "case_id": None,

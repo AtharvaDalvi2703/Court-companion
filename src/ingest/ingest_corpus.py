@@ -109,7 +109,7 @@ def main():
         metadatas = []
         
         for idx, chunk in enumerate(chunks):
-            chunk_id = hashlib.md5(f"{pdf_path.name}_{idx}".encode()).hexdigest()
+            chunk_id = f"{pdf_path.name}__chunk_{idx}"
             
             existing = collection.get(ids=[chunk_id])
             if existing and existing.get("ids") and existing["ids"]:
