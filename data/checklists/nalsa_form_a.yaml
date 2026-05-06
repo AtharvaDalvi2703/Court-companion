@@ -1,0 +1,12 @@
+template: nalsa_form_a
+required_items:
+  - id: applicant_details
+    description: "Applicant name, address, age, occupation, annual income must be present"
+  - id: eligibility
+    description: "Eligibility category under Section 12 LSA Act must be stated"
+  - id: case_details
+    description: "Nature of case, court, opposite party must be included"
+  - id: prima_facie
+    description: "Prima facie case statement must be present"
+  - id: declaration
+    description: "Declaration must be included"

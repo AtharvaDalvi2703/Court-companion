@@ -1,0 +1,14 @@
+template: adjournment_application
+required_items:
+  - id: court_details
+    description: "Court must be specified"
+  - id: case_details
+    description: "Case number and parties must be stated"
+  - id: hearing_date
+    description: "Current hearing date must be mentioned"
+  - id: reason
+    description: "Reason for adjournment must be provided"
+  - id: prayer
+    description: "Prayer for new date must be present"
+  - id: undertaking
+    description: "Undertaking to attend on next date must be included"

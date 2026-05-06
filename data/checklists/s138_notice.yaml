@@ -1,0 +1,18 @@
+template: s138_notice
+required_items:
+  - id: cheque_details
+    description: "Cheque number, date, and amount must be present"
+  - id: drawee_bank
+    description: "Drawee bank name must be present"
+  - id: dishonour_reason
+    description: "Reason for dishonour from memo must be stated"
+  - id: demand_15_days
+    description: "Demand for payment within 15 days must be made"
+  - id: statutory_warning
+    description: "Statement that failure leads to Section 138 complaint"
+  - id: sender_address
+    description: "Sender's full address must be present"
+  - id: recipient_address
+    description: "Recipient's full address must be present"
+  - id: notice_date
+    description: "Notice must be dated"

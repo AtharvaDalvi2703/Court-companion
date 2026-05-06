@@ -1,0 +1,32 @@
+[
+  {
+    "id": "q1",
+    "question": "If the accused doesn't appear after summons in a Section 138 case, what happens?",
+    "expected_keywords": ["non-bailable warrant", "Section 87", "BNSS", "bailable warrant first"],
+    "expected_citations": ["NI Act 1881", "BNSS 2023"]
+  },
+  {
+    "id": "q2",
+    "question": "What is the limitation period for filing a cheque bounce case?",
+    "expected_keywords": ["30 days", "one month", "cause of action"],
+    "expected_citations": ["NI Act 1881"]
+  },
+  {
+    "id": "q3",
+    "question": "I missed my hearing and the judge passed an ex-parte order. Can I set it aside?",
+    "expected_keywords": ["Order 9 Rule 13", "CPC", "30 days"],
+    "expected_citations": ["CPC 1908", "Limitation Act 1963"]
+  },
+  {
+    "id": "q4",
+    "question": "When can I file a first appeal under RTI?",
+    "expected_keywords": ["30 days", "Section 19", "First Appellate Authority"],
+    "expected_citations": ["RTI Act 2005"]
+  },
+  {
+    "id": "q5",
+    "question": "Who is eligible for free legal aid in India?",
+    "expected_keywords": ["Section 12", "women", "children", "SC/ST", "industrial workman"],
+    "expected_citations": ["Legal Services Authorities Act 1987"]
+  }
+]

@@ -1,0 +1,18 @@
+template: s138_complaint
+required_items:
+  - id: court_details
+    description: "Court of magistrate must be specified"
+  - id: party_details
+    description: "Complainant and accused details must be present"
+  - id: cheque_facts
+    description: "Facts of cheque issue must be stated"
+  - id: dishonour_memo
+    description: "Dishonour memo reference must be included"
+  - id: notice_details
+    description: "Notice issuance and service dates must be mentioned"
+  - id: non_payment
+    description: "Non-payment within 15 days must be alleged"
+  - id: prayer
+    description: "Prayer for taking cognizance under Section 138 must be present"
+  - id: document_list
+    description: "List of documents must be included"

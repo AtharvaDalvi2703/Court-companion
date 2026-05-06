@@ -1,0 +1,12 @@
+template: rti_first_appeal
+required_items:
+  - id: appellant_name
+    description: "Name of appellant must be present"
+  - id: original_request
+    description: "Original RTI request date and details must be stated"
+  - id: pio_response
+    description: "PIO's response or non-response must be mentioned"
+  - id: grounds
+    description: "Grounds of appeal must be provided"
+  - id: prayer
+    description: "Prayer must be present"

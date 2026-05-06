@@ -1,0 +1,14 @@
+template: set_aside_order9_rule13
+required_items:
+  - id: court_details
+    description: "Court must be specified"
+  - id: case_details
+    description: "Case number must be stated"
+  - id: order_date
+    description: "Date of ex-parte order must be mentioned"
+  - id: reason
+    description: "Reason for non-appearance must be provided"
+  - id: prayer
+    description: "Prayer to set aside must be present"
+  - id: affidavit
+    description: "Supporting affidavit reference must be included"
